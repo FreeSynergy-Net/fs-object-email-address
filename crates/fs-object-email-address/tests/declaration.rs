@@ -11,6 +11,9 @@ fn id() -> fs_object::ObjectId {
 
 #[test]
 fn the_golden_declaration_row_of_the_email_kind() {
+    // the kind asks for Read (the owner's consent per record, default no); `declaration_of` stays None until the host
+    // read check exists, because fs-object forces None for every masked kind (decision of the security readers).
+    assert_eq!(Email::AI_CEILING, AiCeiling::Read);
     assert_eq!(
         declaration_of::<Email>(),
         Declaration::new(Marking::Sensitive, Sight::Owner, AiCeiling::None)
