@@ -1,0 +1,20 @@
+[package]
+name = "fs-object-email-address"
+description = "FreeSynergy: the e-mail address as a value kind of the object contract: the practical rule of the HTML valid e-mail address, international domains"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["email", "address", "idna"]
+categories = ["parser-implementations"]
+
+[dependencies]
+idna = "1"
+# The object contract: the kind implements `Kind`, the contract makes the object. The only FreeSynergy crate a value kind needs.
+fs-object = { version = "0.9.0", registry = "freesynergy" }
+
+[dev-dependencies]
+toml = { version = "1", default-features = false, features = ["parse", "serde"] }
