@@ -2,11 +2,11 @@
 //! the kind crate has no kernel dependency) through the object contract, the only public way in: the canonical text and the ASCII form of every accepted case, a refusal for
 //! every refused case. (The refusal code words are checked by the unit rows of the crate; a masked kind hides them here.)
 
-use fs_object::Object;
+use fs_core_objects::Object;
 use fs_object_email_address::Email;
 
-fn id() -> fs_object::ObjectId {
-    fs_object::ObjectId::from_bytes([1, 2, 3, 4, 5, 6, 0x70, 8, 0x80, 1, 2, 3, 4, 5, 6, 7])
+fn id() -> fs_core_objects::ObjectId {
+    fs_core_objects::ObjectId::from_bytes([1, 2, 3, 4, 5, 6, 0x70, 8, 0x80, 1, 2, 3, 4, 5, 6, 7])
         .expect("a version 7 id")
 }
 
