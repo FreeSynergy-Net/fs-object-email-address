@@ -10,6 +10,7 @@
 
 mod email;
 mod kind;
+mod link;
 mod problem;
 
 #[cfg(test)]
