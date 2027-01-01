@@ -2,7 +2,7 @@
 
 Version = tag.
 
-## Unreleased
+## 0.1.0
 
 - Added (AI-written, Claude Sonnet 5.5): the value kind `Email` of the object contract (`fs-object` 0.9.0): the check of the practical HTML rule for an e-mail address with international domains, the value type `EmailAddress` (Unicode and ASCII form) and the refusal `EmailProblem`. Declared: marking `Sensitive`, sight owner only, AI ceiling none; the golden declaration row pins it.
 - The shared accept and refuse cases are kept as data (`tests/data/cases.toml`, the file `email` of the kernel's `check-cases`), so the crate has no kernel dependency.
