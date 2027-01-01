@@ -1,6 +1,6 @@
 //! Rows of the `mailto:` link (RFC 6068): the link comes from the checked value, so a refused text has no link.
 
-use fs_core_objects::{Object, ObjectId};
+use fs_object::{Object, ObjectId};
 use fs_object_email_address::Email;
 
 fn id() -> ObjectId {

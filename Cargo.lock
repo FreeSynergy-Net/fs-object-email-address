@@ -70,17 +70,6 @@ source = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/ma
 checksum = "628189526e8adb6be1f9bb05376d7df9224056e7ac1c6e70ba7dc2a04533f9cd"
 
 [[package]]
-name = "fs-core-objects"
-version = "0.11.0"
-source = "git+https://github.com/FreeSynergy-Net/fs-core-objects?rev=b83f01d171ad8a70f028467a87cf6224fb12f8e9#b83f01d171ad8a70f028467a87cf6224fb12f8e9"
-dependencies = [
- "fs-core-time",
- "fs-core-value",
- "serde",
- "sha2",
-]
-
-[[package]]
 name = "fs-core-time"
 version = "0.4.0"
 source = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/main/crates/"
@@ -99,10 +88,22 @@ dependencies = [
 ]
 
 [[package]]
+name = "fs-object"
+version = "0.10.0"
+source = "sparse+https://raw.githubusercontent.com/FreeSynergy-Net/Repository/main/crates/"
+checksum = "0994c08afef90b285546ee0462a2cbf5c9b7c13834ebda4bb8bca93492893775"
+dependencies = [
+ "fs-core-time",
+ "fs-core-value",
+ "serde",
+ "sha2",
+]
+
+[[package]]
 name = "fs-object-email-address"
 version = "0.1.0"
 dependencies = [
- "fs-core-objects",
+ "fs-object",
  "idna",
  "toml",
 ]
@@ -222,9 +223,9 @@ dependencies = [
 
 [[package]]
 name = "iri-string"
-version = "0.7.16"
+version = "0.7.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "63dd64ed620602c31575791a8799dec37451f7787ac6c191be72d74719caa4b4"
+checksum = "3f7aaee25b861acf3a662fdff34bd5b4201879152de94aed27b31a24ac3d647f"
 dependencies = [
  "serde",
 ]
@@ -320,9 +321,9 @@ dependencies = [
 
 [[package]]
 name = "smallvec"
-version = "1.16.7"
+version = "1.16.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
+checksum = "b6aa7f1a21ff270100763253ce249fb77ec7838eb9cf1607f9ce5c900478484e"
 
 [[package]]
 name = "stable_deref_trait"
@@ -332,9 +333,9 @@ checksum = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
 
 [[package]]
 name = "syn"
-version = "3.0.12"
+version = "3.0.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b72eeaa69e2cd64084ba427a92c2838858189ee7942021345e2e5cedf20f3ae5"
+checksum = "6748d478e5cb88a3b8c8c10c8fc0923473780cb4dd5daab8a4218d868aa75347"
 dependencies = [
  "proc-macro2",
  "quote",
